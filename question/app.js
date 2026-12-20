@@ -76,3 +76,35 @@ function remainder(x, y) {
 console.log('5 を 3 で割った余りは ' + remainder(5, 3) + ' です。');
 // Q10 スコープ
 // 変数xは関数fooのスコープの中で宣言されているため、関数の外からは参照できず、x is not definedというエラーになります。
+// 応用編 Q1 標準組み込みオブジェクト
+console.log(Math.floor(Math.random() * 10));
+// 応用編 Q2 コールバック関数
+setTimeout(function() {
+  console.log('Hello World!');
+}, 3000);
+// 応用編 Q3 if
+let num = 5;
+if (num > 0) {
+  console.log('num is greater than 0');
+} else if (num < 0) {
+  console.log('num is less than 0');
+} else {
+  console.log('num is 0');
+}
+// 応用編 Q4 for
+let numbers = [];
+for (let i = 0; i <= 99; i++) {
+  numbers.push(i);
+}
+console.log(numbers);
+// 応用編 Q5 for × if
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+for (let i = 0; i < mixed.length; i++) {
+  if (typeof mixed[i] !== 'number') {
+    console.log('not number');
+  } else if (mixed[i] % 2 === 0) {
+    console.log('even');
+  } else {
+    console.log('odd');
+  }
+}
