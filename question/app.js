@@ -33,8 +33,7 @@ let playerList = [
 ];
 console.log(playerList[1].favorite[1]);
 // Q5 四則演算
-console.log((playerList[0].age + playerList[1].age + playerList[2].age) / 3);
-// Q6 関数
+console.log((playerList[0].age + playerList[1].age + playerList[2].age) / playerList.length);
 function sayHello() {
   console.log('Hello');
 }
